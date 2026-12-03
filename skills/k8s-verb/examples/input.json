@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "get",
+    "list",
+    "watch"
+  ],
+  "used": [
+    "get",
+    "list"
+  ]
+}
